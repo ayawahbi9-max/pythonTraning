@@ -1,0 +1,6 @@
+num_1 = int(input("Enter a number: "))
+num_2 = int(input("Enter another number: "))
+num_3 = int(input("Enter another number: "))
+print(len(str(num_1)))
+print(len(str(num_2)))
+print(len(str(num_3)))
